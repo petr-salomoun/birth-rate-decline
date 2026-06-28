@@ -23,14 +23,14 @@ The core paradox: women seek the best possible father for their children — an 
 
 Global TFR fell from 3.2 (1990) to 2.3 (2022). OECD average: 1.77 → 1.51. East Asia collapsed: Japan 1.54→1.20, Korea 1.57→0.72. The decline correlates with all development indicators — but correlation is not causation.
 
-![Figure 1](figures/fig1_global_decline.png)
+![Figure 1](figures/R01_global_decline.png)
 *Figure 1: (A) Global TFR decline 1990-2022 with OECD highlighted. (B) TFR vs female education (exponential decay fit).*
 
 ### 1.2 Not a Tempo Effect
 
 "Women are just delaying, they'll catch up" — wrong. Completed cohort fertility (actual children by age 45) confirms real decline:
 
-![Figure 1b](figures/fig1_global_decline.png)
+![Figure 1b](figures/R01b_completed_fertility.png)
 *Figure 1b: (A) Completed cohort fertility by country — genuine decline, not just delay. (B) Period TFR vs completed fertility showing tempo distortion and resolution.*
 
 Two things happen simultaneously: (1) completed cohort fertility is genuinely declining, and (2) the tempo effect creates noise. When delay stabilizes, postponed births arrive → period TFR briefly rises ("recuperation," ~1995-2005). The post-2010 drop is the true declining trend resuming.
@@ -39,19 +39,19 @@ Two things happen simultaneously: (1) completed cohort fertility is genuinely de
 
 Countries that had stabilized near replacement (Nordics, Anglosphere) resumed declining after ~2010 — something new, affecting countries already "done" with development.
 
-![Figure 2](figures/fig2_structural_break.png)
+![Figure 2](figures/R02_acceleration.png)
 *Figure 2: (A) Rich country mean TFR showing 2000-2010 plateau then resumed decline. (B) Individual trajectories — universal pattern despite radically different policies.*
 
 **Why the 2008-2010 bump?** A *reconciliation wave* from the 1965-1970 birth cohort — the *last* cohorts with enough biological time remaining to reconcile after delay. Later cohorts delayed further, reached their 30s when reconciliation was no longer feasible, and the decline resumed. No further bump is expected.
 
-![Figure 14](figures/fig14_milestones_shifting.png)
+![Figure 14](figures/R14_reconciliation_wave.png)
 *Figure 14: (A) Age-specific fertility curves by cohort — 1965-1975 cohorts show extended "tail" of late births. (B) OECD mean TFR with dominant cohort annotations.*
 
 ### 1.4 Desire is Unchanged
 
 Desired family size has barely moved. The gap between desired and achieved fertility is growing — ruling out preference change.
 
-![Figure 1c](figures/fig7_intention_gap.png)
+![Figure 1c](figures/R01c_desired_vs_actual.png)
 *Figure 1c: (A) Ideal number of children stable at ~2.0-2.5 for decades. (B) Since 2010 the gap between desired and achieved is growing. The problem is not demand, it's delivery.*
 
 ---
@@ -66,7 +66,7 @@ TFR decline decomposes into:
 
 Both trace to delayed commitment.
 
-![Figure 3](figures/fig3_social_media.png)
+![Figure 3](figures/R03_decomposition.png)
 *Figure 3: (A) Childlessness by birth cohort — rising everywhere, fastest in East Asia (Japan 11%→32%). (B) Children per mother declining. (C) Stacked decomposition. Data ends at cohort 1975; early indicators for 1980+ suggest acceleration.*
 
 ### 2.2 The Linear Commitment Decline
@@ -78,12 +78,12 @@ Committed partnership by age 30 has declined at a constant rate (~4.5pp per 5-ye
 
 **"But don't they catch up later?"** — No:
 
-![Figure 4b](figures/fig4_biological_cliff.png)
+![Figure 4b](figures/R04b_marriage_by_age.png)
 *Figure 4b: (A) % ever-partnered by age 30, 35, AND 40 — all declining. (B) % never-partnered at 45 rising — permanent singlehood.*
 
 Even those who "catch up" by 35-40 face the biological constraint — too late for desired family size. Key finding: the delay has operated **continuously since the ~1970 cohort entered the partnership market (~1990 onward)**, with no acceleration at any point — ruling out any single event.
 
-![Figure 4](figures/fig4_biological_cliff.png)
+![Figure 4](figures/R04_linear_commitment.png)
 *Figure 4: % ever-partnered by 30, constant linear decline from ~1970 cohort. Vertical lines mark app launches — no inflection.*
 
 **Where in the pipeline does it break?** Real data (NSFG, Census CPS, NCHS):
@@ -94,7 +94,7 @@ Even those who "catch up" by 35-40 face the biological constraint — too late f
 
 The exploding gap is **cohabitation → marriage** (0.8yr → 4.7yr) and **sex → cohabitation** (5yr → 7yr). People START dating at the same age — they just take much longer to commit.
 
-![Figure 9](figures/fig5_pipeline.png)
+![Figure 9](figures/R09_pipeline.png)
 *Figure 9: (A) Life-course milestones by cohort. (B) Female/male earnings crossing 70% (~1990), coinciding with the pipeline break.*
 
 ### 2.3 The Biological Constraint
@@ -111,7 +111,7 @@ Monte Carlo simulation (5000 women per scenario):
 - Mean start = 32 → 1.9 (below replacement)
 - Mean start = 34 → 1.4
 
-![Figure 5](figures/fig5_pipeline.png)
+![Figure 5](figures/R05_biology_constraint.png)
 *Figure 5: (A) Fecundability curve. (B) Achievable children vs mean starting age — flat until ~28 then drops steeply. (C) Actual country data overlaid on model.*
 
 **Timing gates:** To achieve population-average 2.0 children, mean first attempt ≤ ~32. To start by 32: partnership by ~29. To commit by 29: active search by 27.5.
@@ -128,7 +128,7 @@ Monte Carlo simulation (5000 women per scenario):
 
 **Where it fails:** Education completion age has stabilized (23-25 in OECD), yet first birth continues past 30. Something else delays partnership 5-8 years post-education. Education's crucial *indirect* effect: enabling female economic independence (addressed later).
 
-![Figure 7](figures/fig7_intention_gap.png)
+![Figure 7](figures/R07_education_plateau.png)
 *Figure 7: (A) Female tertiary enrollment approaching saturation. (B) First birth age rising well beyond education completion.*
 
 **Notable exception:** Japan had low female tertiary enrollment (50-65%) yet deep TFR collapse.
@@ -181,7 +181,7 @@ Previously (born 1965): singlehood was economically costly, socially stigmatized
 - **Parental housing:** Living with parents into 30s (Italy, Spain, East Asia)
 - **Entertainment substitutes:** Streaming, gaming, social media (Japan's extreme case)
 
-![Figure H-pipeline](figures/fig5_pipeline.png)
+![Figure H-pipeline](figures/H_pipeline_breakpoint.png)
 *Figure H-pipeline: (A) Life-course milestones by cohort — first sex stable, cohabitation/marriage/birth rising. (B) Cohabitation phase transition: flat for 1960-72 cohorts, then accelerating rise.*
 
 **Cross-country validation (r=0.999):** The year each country's female/male earnings crossed 70% predicts EXACTLY which cohort experienced the break:
@@ -196,7 +196,7 @@ Previously (born 1965): singlehood was economically costly, socially stigmatized
 
 The aggregate median shows gentle slope because the transition wasn't uniform — a fraction delayed dramatically while the rest partnered on schedule:
 
-![Figure 16](figures/fig16_misdiagnoses.png)
+![Figure 16](figures/R16_cohort_transition.png)
 *Figure 16: Age-at-first-partnership distributions by cohort — emerging BIMODALITY, with the delayed mode dominating in later cohorts.*
 
 **The Italy/Spain paradox:** LOW female earnings but HIGH delay — because 70% of 25-34 year-olds live with parents. The enabler is "singlehood is not painful" from ANY source.
@@ -220,7 +220,7 @@ Female mate selectivity is evolutionary (Trivers 1972): higher reproductive inve
 
 The bio-clock doesn't change what women WANT — it changes what they'll ACCEPT. This arrives too late for maximum fertility.
 
-![Figure H](figures/fig15_dating_dynamics.png)
+![Figure H](figures/H_female_choosiness.png)
 *Figure H-choosiness: (A) Standards by gender. (B) Standards inflation over time. (C) Reconciliation curve — compromise rising from age 27-30.*
 
 ### 4.3 The Amplifier: Rank Delusion in Expanded Pools
@@ -229,7 +229,7 @@ Comfortable singlehood creates CONDITIONS for delay. Selectivity DRIVES it. But 
 
 **Attention concentration (winner-take-all):** Top 20% receive ~80% of positive attention. Everyone sees the same pool but *effective* pools vary 500×. Bottom tier exits; middle tier delays; top tier won't commit. **Collapsed evaluation cost:** Checking one more option dropped from ~10 hours (1975) to ~3 seconds (2024). Men adopt "try everyone, filter later"; women adopt "wait for the best responder." Both delay through opposite mechanisms.
 
-![Figure 8b](figures/fig8_interventions.png)
+![Figure 8b](figures/R08b_pool_illusion.png)
 *Figure 8b: (A) Likes by male percentile — top 10% get 60%, bottom 50% get <5%. (B) Perceived vs effective pool by tier. (C) Queue size per match.*
 
 ### 4.5 The Rank Delusion Causal Mechanism
@@ -249,12 +249,12 @@ Delay increases 4.6× from village to apps — partnership at 25 vs 32-33. That 
 
 **Empirical validation:** OkCupid (N≈500k): +20pp overestimation (model: +18.3pp). Bruch & Newman (2018, *Science*, N=186,000): aspirational pursuit = 4.4× longer to pair (model: 4.6×). US Census: rural→mega-city residual +3.8 years after controls.
 
-![Figure 15b](figures/fig15_dating_dynamics.png)
+![Figure 15b](figures/R15b_rank_delusion_empirical.png)
 *Figure 15b: (A) Self-assessed vs actual rank. (B) Overestimation grows with pool size. (C) Aspirational gap → delay. (D) Marriage age residual by locality. (E) Response rate <5% at +1.5 SD. (F) 12+ months single when pursuing aspirationally.*
 
 **Gender asymmetry** creates a **double bottleneck**: Men get direct rejection (bottom 50%: <1.5% match rate → withdrawal; "not looking" rose 12%→34%). Women get misleading abundance (15% match rate → rank inflation → pursuit of top who won't commit). This asymmetry is a product of pool size: in friend groups (pool ~30), partnership rates are equal.
 
-![Figure 8c](figures/fig8_interventions.png)
+![Figure 8c](figures/R08c_gender_tiers.png)
 *Figure 8c: Match rate asymmetry by gender and attractiveness tier.*
 
 ### 4.7 The Reconciliation Paradox
@@ -267,7 +267,7 @@ The clock forces compromise at 31-34, but **women who delay end up with WORSE pa
 4. **Divorce rebounds:** U-shape — 25-29 most stable (22%); 35+ rises to 28%
 5. **Satisfaction drops:** Peaks at marriage age 25-29
 
-![Figure H8](figures/fig6_urgency_lag.png)
+![Figure H8](figures/H08_late_reconciliation.png)
 *Figure H8: (A) Divorce risk U-shape. (B) Available BA+ men by age. (C) Hypogamy rising. (D) Delay → depleted pool → mismatch → dissolution.*
 
 Late reconcilers have fewer children (biology) AND higher divorce — further reducing fertility.
